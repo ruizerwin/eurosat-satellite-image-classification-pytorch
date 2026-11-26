@@ -1,0 +1,85 @@
+{
+  "timestamp_utc": "2026-11-26T17:13:24.420714+00:00",
+  "selection_status": "frozen",
+  "test_set_accessed": true,
+  "primary_metric": "validation_macro_f1",
+  "candidate_pool": [
+    "E1",
+    "E2",
+    "E3",
+    "E4",
+    "M2"
+  ],
+  "excluded_from_selection": [
+    "M3"
+  ],
+  "tie_breakers": [
+    "lower_best_val_loss",
+    "lower_training_seconds",
+    "fewer_total_parameters"
+  ],
+  "selected_experiment_id": "E4",
+  "selected_architecture": "BaselineCNN",
+  "selected_hyperparameters": {
+    "learning_rate": 0.001,
+    "batch_size": 64,
+    "weight_decay": 0.0001
+  },
+  "selected_validation_metrics": {
+    "best_val_loss": 0.29325417228043077,
+    "val_accuracy": 0.9085,
+    "macro_precision": 0.9091896720835342,
+    "macro_recall": 0.9084999999999999,
+    "macro_f1": 0.9079234477054662,
+    "training_seconds": 157.6850856000001
+  },
+  "selected_parameter_counts": {
+    "total_parameters": 1143242,
+    "trainable_parameters": 1143242
+  },
+  "selected_checkpoint_path": "C:\\laragon\\www\\fanshawe-ai-ml\\courses\\INFO-6147-Deep-Learning-PyTorch\\final-project\\models\\e4_best.pt",
+  "fair_ranking_by_macro_f1": [
+    {
+      "experiment_id": "E4",
+      "macro_f1": 0.9079234477054662,
+      "best_val_loss": 0.29325417228043077,
+      "training_seconds": 157.6850856000001
+    },
+    {
+      "experiment_id": "E3",
+      "macro_f1": 0.9037333844289439,
+      "best_val_loss": 0.2978569111600518,
+      "training_seconds": 139.4905730999999
+    },
+    {
+      "experiment_id": "E1",
+      "macro_f1": 0.8922754379537728,
+      "best_val_loss": 0.32146636555716396,
+      "training_seconds": 149.85817809999753
+    },
+    {
+      "experiment_id": "M2",
+      "macro_f1": 0.8658155823879223,
+      "best_val_loss": 0.36010675930976865,
+      "training_seconds": 157.1421805
+    },
+    {
+      "experiment_id": "E2",
+      "macro_f1": 0.8461556425688904,
+      "best_val_loss": 0.4373968940973282,
+      "training_seconds": 152.7756148999997
+    }
+  ],
+  "transfer_reference": [
+    {
+      "experiment_id": "M3",
+      "architecture": "ResNet18_transfer",
+      "macro_f1": 0.9649165949382011,
+      "val_accuracy": 0.965,
+      "best_val_loss": 0.1009647126160562,
+      "training_seconds": 249.2866989999984
+    }
+  ],
+  "rationale": "Selected E4 because it has the highest validation macro F1 (0.9079) among fair from-scratch candidates (E1\u2013E4, M2). M3 is retained only as an optional transfer-learning reference.",
+  "test_metrics_path": "C:\\laragon\\www\\fanshawe-ai-ml\\courses\\INFO-6147-Deep-Learning-PyTorch\\final-project\\results\\final_test_metrics.json"
+}

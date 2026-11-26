@@ -1,0 +1,16 @@
+{
+  "image_size": 64,
+  "mean_rgb": [
+    0.344436913728714,
+    0.3818507194519043,
+    0.4092674255371094
+  ],
+  "std_rgb": [
+    0.2018098086118698,
+    0.13608036935329437,
+    0.11567899584770203
+  ],
+  "computed_from": "train_split_only",
+  "num_train_images": 7000,
+  "includes_augmentation": false
+}

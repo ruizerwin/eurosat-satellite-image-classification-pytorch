@@ -1,0 +1,72 @@
+{
+  "format_version": 1,
+  "created_utc": "2026-11-26T17:20:13.174750+00:00",
+  "experiment_id": "E4",
+  "architecture": "BaselineCNN",
+  "framework": "pytorch",
+  "image_size": 64,
+  "mean_rgb": [
+    0.344436913728714,
+    0.3818507194519043,
+    0.4092674255371094
+  ],
+  "std_rgb": [
+    0.2018098086118698,
+    0.13608036935329437,
+    0.11567899584770203
+  ],
+  "class_names": [
+    "AnnualCrop",
+    "Forest",
+    "HerbaceousVegetation",
+    "Highway",
+    "Industrial",
+    "Pasture",
+    "PermanentCrop",
+    "Residential",
+    "River",
+    "SeaLake"
+  ],
+  "class_to_idx": {
+    "AnnualCrop": 0,
+    "Forest": 1,
+    "HerbaceousVegetation": 2,
+    "Highway": 3,
+    "Industrial": 4,
+    "Pasture": 5,
+    "PermanentCrop": 6,
+    "Residential": 7,
+    "River": 8,
+    "SeaLake": 9
+  },
+  "num_classes": 10,
+  "hyperparameters": {
+    "learning_rate": 0.001,
+    "batch_size": 64,
+    "weight_decay": 0.0001
+  },
+  "parameter_counts": {
+    "total_parameters": 1143242,
+    "trainable_parameters": 1143242
+  },
+  "validation_metrics": {
+    "best_val_loss": 0.29325417228043077,
+    "val_accuracy": 0.9085,
+    "macro_precision": 0.9091896720835342,
+    "macro_recall": 0.9084999999999999,
+    "macro_f1": 0.9079234477054662,
+    "training_seconds": 157.6850856000001
+  },
+  "test_metrics": {
+    "test_loss": 0.27797742280364035,
+    "test_accuracy": 0.908,
+    "macro_precision": 0.9085358342519958,
+    "macro_recall": 0.908,
+    "macro_f1": 0.9077206476851203,
+    "weighted_precision": 0.9085358342519958,
+    "weighted_recall": 0.908,
+    "weighted_f1": 0.9077206476851202
+  },
+  "seed": 42,
+  "notes": "BaselineCNN trained from scratch on a balanced EuroSAT RGB subset. Intended only for the ten EuroSAT classes listed in class_names."
+}

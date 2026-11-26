@@ -1,0 +1,44 @@
+{
+  "passed": [
+    "No nn.Softmax / suspicious forward Softmax pattern found",
+    "CrossEntropyLoss is used",
+    "Train/val transform isolation checks are present in notebook",
+    "EuroSAT download=True present",
+    "CPU/GPU device selection present",
+    "No absolute drive-path literals in code cells",
+    "All 14 required figures exist",
+    "Required metrics/model/docs files exist",
+    "selected_model.json freezes E4",
+    "selected_model metrics match experiments.csv E4",
+    "Report contains 0.9085",
+    "Report contains 0.9079",
+    "Report contains 0.9080",
+    "Report contains 0.9077",
+    "val/test comparison CSV matches final_test_metrics.json",
+    "Presentation contains 0.9080",
+    "Presentation contains 0.9077",
+    "Presentation contains 0.9085",
+    "Presentation contains E4",
+    "No index overlap among train/val/test in split_indices.csv",
+    "Split sizes are 7000/2000/1000",
+    "Subset has 10,000 rows",
+    "Final package architecture is BaselineCNN",
+    "Final model output shape is [B,10] logits",
+    "Post-hoc Softmax probabilities sum to 1",
+    "final_eurosat_cnn.pt weights match e4_best.pt exactly",
+    "Single-image inference OK on AnnualCrop_1.jpg",
+    "Package normalization matches normalization_stats.json",
+    "Report contains 2 DOI(s)",
+    "No concrete published GitHub project URL claimed"
+  ],
+  "notes": [
+    "Report still contains pending/unpublished GitHub language (expected until publish)"
+  ],
+  "failures": [],
+  "expected_metrics": {
+    "val_accuracy": 0.9085,
+    "val_macro_f1": 0.9079,
+    "test_accuracy": 0.908,
+    "test_macro_f1": 0.9077
+  }
+}
