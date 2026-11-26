@@ -453,4 +453,5 @@ This capstone produced a complete, reproducible EuroSAT RGB classification pipel
 - **PDF export:** `docs/INFO_6147_Capstone_Report.pdf`
 - Presentation: `docs/INFO_6147_Capstone_Presentation.pptx`
 
-GitHub URL remains pending until Step 25 (no fabricated link).
+GitHub: https://github.com/ruizerwin/eurosat-satellite-image-classification-pytorch
+Colab: https://colab.research.google.com/github/ruizerwin/eurosat-satellite-image-classification-pytorch/blob/main/INFO_6147_Capstone_EuroSAT.ipynb

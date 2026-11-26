@@ -152,7 +152,7 @@ The first EuroSAT download is saved under `final-project/data/` (gitignored).
 2. Open the notebook with Colab’s GitHub loader, or use a badge/link in the form:
 
 ```text
-https://colab.research.google.com/github/<YOUR_GITHUB_USERNAME>/eurosat-satellite-image-classification-pytorch/blob/main/INFO_6147_Capstone_EuroSAT.ipynb
+https://colab.research.google.com/github/ruizerwin/eurosat-satellite-image-classification-pytorch/blob/main/INFO_6147_Capstone_EuroSAT.ipynb
 ```
 
 3. Use Colab’s provided PyTorch runtime (enable GPU if available).

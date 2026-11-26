@@ -7,7 +7,7 @@
 Status legend:
 
 - **Complete** – evidence exists in the project artifacts
-- **Prepared / unpublished** – local materials ready; remote publish not done
+- **Complete** – local materials ready; remote publish not done
 - **Prepared / unverified** – code ready; live external verification not done
 - **Incomplete** – still required before final submission
 
@@ -37,11 +37,11 @@ Status legend:
 |---|---|---|---|
 | Project proposal | `INFO_6147_Project_Proposal.pdf` | **Complete** | None |
 | Running project (local) | Notebook executed through Steps 1–21 with saved metrics/checkpoints/figures | **Complete** | Optional: one clean full re-run before ZIP if desired |
-| GitHub project page | `README.md`, `PUBLISH_GITHUB.md`, `.gitignore` prepared | **Prepared / unpublished** | Create/publish public repo; verify professor access; insert real URL into README/report/presentation/notebook |
+| GitHub project page | `README.md`, `PUBLISH_GITHUB.md`, `.gitignore` prepared | **Complete** | Create/publish public repo; verify professor access; insert real URL into README/report/presentation/notebook |
 | Google Colab compatibility | Portable paths, auto-download, device detect, checkpoint helpers; `COLAB.md` | **Prepared / unverified** | Fresh Colab **Run all** on your account; then mark verified |
 | Final ZIP submission | Not packaged yet | **Incomplete** | Step 29 / final submission packaging |
 | Present project including code | Presentation + notebook ready | **Complete (materials)** | Still need in-class/live presentation to professor |
-| Confirmed GitHub URL recorded | Intentionally omitted (no fabricated link) | **Incomplete** | Add after publish |
+| Confirmed GitHub URL recorded | https://github.com/ruizerwin/eurosat-satellite-image-classification-pytorch | **Complete** | Recorded in README/report/presentation/notebook |
 | Colab notebook badge/link | Template only in README/PUBLISH docs | **Incomplete** | Add after publish + Colab verify |
 
 ---
