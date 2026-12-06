@@ -1,13 +1,7 @@
-# INFO-6147 Capstone – portable dependency list for local / Colab reference
-# Local: prefer the course .venv via `uv sync` from the course root.
-# Colab: use the runtime PyTorch/Torchvision unless an install is truly needed.
-# Do not install a Windows-specific CUDA wheel inside Google Colab.
-
+torch
+torchvision
 numpy
 pandas
 matplotlib
 scikit-learn
-pillow
-tqdm
-torch
-torchvision
+Pillow

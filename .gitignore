@@ -1,62 +1,29 @@
 # Virtual environments
 .venv/
 venv/
-.env/
-.env.*
+env/
 
-# Dataset downloads (large files)
-data/eurosat/
-data/EuroSAT/
-data/**/*.zip
-data/**/*.tar
-data/**/*.tar.gz
-*.zip
-!INFO_6147_Deep_Learning_Capstone_Erwin_Padilla.zip
-
-# Model checkpoints / weights
-models/*.pt
-models/*.pth
-models/*.ckpt
-models/*.bin
-!models/.gitkeep
-
-# Experiment artifacts that may grow large
-results/**/*.pt
-results/**/*.pth
-results/**/*.pkl
-results/**/*.pickle
-!results/figures/.gitkeep
-!results/.gitkeep
-
-# Jupyter / Python caches
-.ipynb_checkpoints/
+# Python cache
 __pycache__/
 *.py[cod]
+*$py.class
 .pytest_cache/
 
-# IDE / OS
-.idea/
-.vscode/
+# Jupyter
+.ipynb_checkpoints/
+
+# Dataset cache and trained weights
+data/
+models/
+*.pth
+*.pt
+*.zip
+
+# Temporary / OS / IDE
+_tmp_*
+*.tmp
+*.bak
 .DS_Store
 Thumbs.db
-
-# Credentials / secrets
-*.key
-*.pem
-credentials.json
-secrets.json
-token.json
-
-# Temporary files
-*.tmp
-*.log
-_tmp_*
-
-# Large HTML export with embedded images (keep Markdown/PDF instead)
-docs/*.html
-
-# Keep folder placeholders
-!data/.gitkeep
-!models/.gitkeep
-!results/.gitkeep
-!results/figures/.gitkeep
+.idea/
+.vscode/
